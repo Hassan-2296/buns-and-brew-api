@@ -1,0 +1,15 @@
+{
+  "name": "buns-and-brew-api",
+  "version": "1.0.0",
+  "description": "REST API for Buns & Brew menu items",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
